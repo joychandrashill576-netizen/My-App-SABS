@@ -1,0 +1,8 @@
+{
+  "version": "AGNI-v2.0",
+  "algorithm": "HMAC-SHA256",
+  "hmac": "d41e2da413311492c676cdf7ec4668a8734b185095581b970163918cb1cf09d5",
+  "sha256": "a98aa51d5df78baa089bef060a347089b67c66a5f60fb573ddbddffca6563497",
+  "sizeBytes": 8133,
+  "sealedAt": "2026-12-22T06:04:54.210Z"
+}

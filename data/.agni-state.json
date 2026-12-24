@@ -1,0 +1,58 @@
+{
+  "lockdown": false,
+  "blockedCount": 5,
+  "wafBlockedCount": 0,
+  "failedLogins": {},
+  "ipJails": {},
+  "threats": [
+    {
+      "id": "AGNI-1797919476754-b61a",
+      "type": "CSRF_BLOCKED",
+      "severity": "critical",
+      "ipMasked": "local",
+      "path": "/api/notifications/clear",
+      "detail": "সন্দেহজনক CSRF অনুরোধ ব্লক করা হয়েছে",
+      "timestamp": "2026-12-22T06:04:36.754Z"
+    },
+    {
+      "id": "AGNI-1797919462445-7173",
+      "type": "PRIVILEGE_ESCALATION",
+      "severity": "critical",
+      "ipMasked": "local",
+      "path": "/api/agni/status",
+      "detail": "SANS-002 (member) অননুমোদিত পেমেন্ট যাচাই/রসিদ সম্পাদনার চেষ্টা করেছেন",
+      "timestamp": "2026-12-22T06:04:22.445Z"
+    },
+    {
+      "id": "AGNI-1797780825399-c2a8",
+      "type": "PATH_PROBE",
+      "severity": "critical",
+      "ipMasked": "local",
+      "path": "/data/club-data.json",
+      "detail": "গোপন ফাইল বা ডিরেক্টরি অ্যাক্সেসের চেষ্টা ব্লক করা হয়েছে (/data/club-data.json)",
+      "timestamp": "2026-12-20T15:33:45.399Z"
+    },
+    {
+      "id": "AGNI-1797780825395-d92c",
+      "type": "SSRF_BLOCKED",
+      "severity": "critical",
+      "ipMasked": "local",
+      "path": "/api/proxy-asset",
+      "detail": "অননুমোদিত প্রক্সি হোস্ট ব্লক করা হয়েছে: evil.example.com",
+      "timestamp": "2026-12-20T15:33:45.395Z"
+    },
+    {
+      "id": "AGNI-1797780686719-85bb",
+      "type": "SSRF_BLOCKED",
+      "severity": "critical",
+      "ipMasked": "local",
+      "path": "/api/proxy-asset",
+      "detail": "অননুমোদিত প্রক্সি হোস্ট ব্লক করা হয়েছে: evil.example.com",
+      "timestamp": "2026-12-20T15:31:26.719Z"
+    }
+  ],
+  "adminPasscodeUpdatedAt": "2026-12-20T15:22:58.962Z",
+  "adminPasscodeIsDefault": false,
+  "founderPasswordUpdatedAt": "2026-12-22T06:04:18.579Z",
+  "founderPasswordIsDefault": false
+}

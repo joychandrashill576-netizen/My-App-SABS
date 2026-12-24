@@ -1,0 +1,140 @@
+{
+  "members": [
+    {
+      "id": "SANS-001",
+      "username": "sng1700000000",
+      "name": "সংঘ অ্যাডমিন",
+      "phone": "01700000000",
+      "pin": "agni$scrypt$v1$eb60c9797ce193f697d89641861c7db1$e3c11646d77fa5e22b48e5c38d74a600728eb3aa0b2f6793a9451d5d98aae607c6093e782dd31b60d91ac629aab97bf2591ee2f6fb4b982e8bc852896e8eb213",
+      "role": "super_admin",
+      "status": "active",
+      "fatherName": "Admin",
+      "whatsapp": "01700000000",
+      "occupation": "Administrator",
+      "cardType": "gold",
+      "customDesignation": "প্রধান পরিচালক (Super Admin)",
+      "committeeType": "special_council_5",
+      "committeePosition": "সভাপতি ও প্রধান পরিচালক",
+      "createdAt": "2026-12-20T15:22:58.912Z"
+    },
+    {
+      "id": "SANS-002",
+      "username": "dem1812345678",
+      "name": "ডেমো সদস্য",
+      "phone": "+8801812345678",
+      "pin": "agni$scrypt$v1$34b61b989b4df70947f184d965761580$53a49c7ed87cd5bc21d83a2623170c1e360656901448de8976355371d71c67678b4b6dfc033903de705c418460a80557d8c3fc26585849705864d01c161a7883",
+      "role": "member",
+      "status": "active",
+      "fatherName": "ডেমো পিতা",
+      "bloodGroup": "O+",
+      "whatsapp": "+8801812345678",
+      "occupation": "ছাত্র",
+      "cardType": "normal",
+      "committeeType": "general",
+      "district": "চট্টগ্রাম",
+      "permanentAddress": "সাদীনগর, ফটিকছড়ি, চট্টগ্রাম",
+      "joinedAt": "2026-12-21T04:59:49.881Z",
+      "createdAt": "2026-12-21T04:59:49.881Z"
+    }
+  ],
+  "payments": [],
+  "announcements": [
+    {
+      "id": "ANN-1793829247288",
+      "title": "কালী পূজা ২০২৬",
+      "content": "অনেক জরুরি",
+      "category": "meeting",
+      "authorId": "SANS-004",
+      "createdAt": "2026-11-04T21:54:07.288Z"
+    },
+    {
+      "id": "ANN-001",
+      "title": "স্বাগতম",
+      "content": "আমাদের সংঘের ডিজিটাল পোর্টালে সবাইকে স্বাগতম।",
+      "category": "General",
+      "authorId": "SANS-001",
+      "createdAt": "2026-11-04T20:54:57.203Z"
+    }
+  ],
+  "expenses": [],
+  "meetings": [],
+  "activityLogs": [
+    {
+      "id": "LOG-1797829189881-78",
+      "action": "MEMBER_REGISTER",
+      "performedBy": "SANS-002",
+      "performedByName": "ডেমো সদস্য",
+      "target": "SANS-002",
+      "details": "নতুন সদস্য নিবন্ধন: ডেমো সদস্য (@dem1812345678)",
+      "timestamp": "2026-12-21T04:59:49.881Z",
+      "severity": "info",
+      "ipMasked": "local",
+      "prevHash": "99fb1acc14abb0f12fe25bbcc6c1182b38683e1086201a5a688810da15a1181e",
+      "hash": "32137f3708cb596d1d2cea2e4b907283974540df6dc968f3cd74730c8de17aef"
+    },
+    {
+      "id": "LOG-1797780207696-897",
+      "action": "SELF_DELETE_ACCOUNT",
+      "performedBy": "SANS-003",
+      "performedByName": "Admin Two",
+      "target": "SANS-003",
+      "details": "Admin Two (SANS-003) নিজের অ্যাকাউন্ট ডিলিট করেছেন",
+      "timestamp": "2026-12-20T15:23:27.696Z",
+      "severity": "warn",
+      "ipMasked": "local",
+      "prevHash": "b57e1bd5fc2cf227e02d620541c0e649c362e41c851c597f8eaeabae7c5196d7",
+      "hash": "99fb1acc14abb0f12fe25bbcc6c1182b38683e1086201a5a688810da15a1181e"
+    },
+    {
+      "id": "LOG-1797780207634-355",
+      "action": "SELF_DELETE_ACCOUNT",
+      "performedBy": "SANS-002",
+      "performedByName": "Admin One",
+      "target": "SANS-002",
+      "details": "Admin One (SANS-002) নিজের অ্যাকাউন্ট ডিলিট করেছেন",
+      "timestamp": "2026-12-20T15:23:27.634Z",
+      "severity": "warn",
+      "ipMasked": "local",
+      "prevHash": "48f63d9123b7ace3c4df8ee42db8696f766063fa8c9b909dd9f2315a998826a1",
+      "hash": "b57e1bd5fc2cf227e02d620541c0e649c362e41c851c597f8eaeabae7c5196d7"
+    },
+    {
+      "id": "LOG-1797780207578-474",
+      "action": "AGNI_ADMIN_REGISTERED",
+      "performedBy": "SANS-003",
+      "performedByName": "Admin Two",
+      "target": "SANS-003",
+      "details": "নতুন সদস্য নিবন্ধন: Admin Two (@adm1711223399) [অ্যাডমিন পাসকোড]",
+      "timestamp": "2026-12-20T15:23:27.578Z",
+      "severity": "warn",
+      "ipMasked": "local",
+      "prevHash": "cce83408dcc57fc8f8698752b4564ea8b2116895dd47350a1cbea55b330df012",
+      "hash": "48f63d9123b7ace3c4df8ee42db8696f766063fa8c9b909dd9f2315a998826a1"
+    },
+    {
+      "id": "LOG-1797780207474-647",
+      "action": "AGNI_ADMIN_REGISTERED",
+      "performedBy": "SANS-002",
+      "performedByName": "Admin One",
+      "target": "SANS-002",
+      "details": "নতুন সদস্য নিবন্ধন: Admin One (@adm501112233) [অ্যাডমিন পাসকোড]",
+      "timestamp": "2026-12-20T15:23:27.474Z",
+      "severity": "warn",
+      "ipMasked": "local",
+      "prevHash": "e1b428ac8c74f8afa11ebe1c053d24d30b75f81a97f6961bd1021db8c0353338",
+      "hash": "cce83408dcc57fc8f8698752b4564ea8b2116895dd47350a1cbea55b330df012"
+    },
+    {
+      "id": "LOG-1797780178962-RESET",
+      "action": "AGNI_FRESH_LOGIN_RESET",
+      "performedBy": "OWNER",
+      "performedByName": "সিস্টেম মালিক",
+      "details": "পুরনো সকল লগইন অ্যাকাউন্ট ও সেশন মুছে নতুন শক্তিশালী অগ্নি ক্রেডেনশিয়াল সেট করা হয়েছে।",
+      "timestamp": "2026-12-20T15:22:58.962Z",
+      "severity": "warn",
+      "prevHash": "GENESIS_AGNI",
+      "hash": "e1b428ac8c74f8afa11ebe1c053d24d30b75f81a97f6961bd1021db8c0353338"
+    }
+  ],
+  "adminPasscodeHash": "agni$scrypt$v1$130bcfa44087a04d32414a2e4fdc0d8b$997820bf78f111543ce1537a4aa80c97e06e2f684cd391138740eb9dc7c129a7a15599cdbd9f1d1e5770112c67654ac2d341fe8f4be424695f6eaf860e51c82c"
+}

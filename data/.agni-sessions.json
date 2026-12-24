@@ -1,0 +1,46 @@
+[
+  {
+    "tokenHash": "8e225a2c7a9f92aaee0042b65a609b617e2cf2f8f70c32b4299c89c1f556c3eb",
+    "userId": "SANS-001",
+    "csrfToken": "M87So3ffoYKs-DfTPm8Y3HybCzpxBbKW",
+    "ipHash": "056f7d03564338014767ab27fe4f6b0871b4e5ef337bddaeaf03159f3e54c83d",
+    "uaHash": "32deec8da0cf89ea46c8b0e4a64f5e1be5f4427af350b19ce2c089fb7f23a183",
+    "createdAt": "2026-12-21T21:20:58.199Z",
+    "lastSeenAt": "2026-12-21T21:20:58.199Z",
+    "expiresAt": 1797974458199,
+    "absoluteExpiresAt": 1798492858199
+  },
+  {
+    "tokenHash": "9849b1f7881b4c97f07f2f5ff1a4a0e7c8c4dd1c9f0bf8e76d2024e8b204328c",
+    "userId": "SANS-001",
+    "csrfToken": "rN875Erx-Dh27aVn3ZDm6SM-U3ZPC7Fu",
+    "ipHash": "02748065faf04349b20207c92d7250cb2f5fdf9aa025a50383189007a6c834f6",
+    "uaHash": "7264dd06bb304edbdd0a891088b349746f9a5fd000a5cdab116ad30e1b8e3089",
+    "createdAt": "2026-12-21T21:20:58.792Z",
+    "lastSeenAt": "2026-12-21T21:20:58.792Z",
+    "expiresAt": 1797974458792,
+    "absoluteExpiresAt": 1798492858792
+  },
+  {
+    "tokenHash": "472e55173375808f5b2cb07cfdcdee6c0cdd0f355489a4e64a284976c1cdc521",
+    "userId": "SANS-001",
+    "csrfToken": "VMnYryseJ-fpSag8lV7LGo1ZApW518x8",
+    "ipHash": "02748065faf04349b20207c92d7250cb2f5fdf9aa025a50383189007a6c834f6",
+    "uaHash": "7264dd06bb304edbdd0a891088b349746f9a5fd000a5cdab116ad30e1b8e3089",
+    "createdAt": "2026-12-22T05:59:04.280Z",
+    "lastSeenAt": "2026-12-22T05:59:04.280Z",
+    "expiresAt": 1798005544280,
+    "absoluteExpiresAt": 1798523944280
+  },
+  {
+    "tokenHash": "4a75f7c43bfbdd0a4379f5b237509704479c07718a2a0615b2f40d0799275ce3",
+    "userId": "SANS-001",
+    "csrfToken": "nCfO3xSrlzBnXqFguJfeK4NEiVZ6e1s6",
+    "ipHash": "25bf8e1a2393f1108d37029b3df5593236c755742ec93465bbafa9b290bddcf6",
+    "uaHash": "5e5e54861bcca7c5596e62e48d71fb09c8393a8ccd2a9386bf2a796b7f8fe300",
+    "createdAt": "2026-12-22T06:04:32.830Z",
+    "lastSeenAt": "2026-12-22T06:04:32.830Z",
+    "expiresAt": 1798005872830,
+    "absoluteExpiresAt": 1798524272830
+  }
+]

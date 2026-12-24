@@ -1,0 +1,6 @@
+{
+  "name": "সাদীনগর অগ্নি বীর সংঘ",
+  "description": "সাদীনগর অগ্নি বীর সংঘের সার্বজনীন পূজা, মাসিক চাঁদা আদায় ও সদস্য ডিজিটাল পোর্টাল।",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
